@@ -3,8 +3,8 @@
 An end-to-end PySpark portfolio project using the public USGS earthquake catalog.
 
 ## Explore and run
-- **Kaggle:** Import `notebooks/Global_Earthquake_Analytics.ipynb` into a new Kaggle Notebook. Enable Internet in Notebook Settings, then Run All.
-- **Google Colab:** Open the notebook from this repository using the Colab GitHub importer.
+- **Kaggle:** [Create a Kaggle Notebook](https://www.kaggle.com/code), import `notebooks/Global_Earthquake_Analytics.ipynb`, enable Internet in Notebook Settings, then Run All.
+- **Google Colab:** [Open this notebook in Colab](https://colab.research.google.com/github/davidnho/spark_portfolio/blob/master/notebooks/Global_Earthquake_Analytics.ipynb).
 - **Dashboard:** Run the pipeline, then launch the Streamlit app (instructions below).
 
 ## Architecture
